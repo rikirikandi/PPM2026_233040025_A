@@ -1,0 +1,25 @@
+name: pertemuan_7
+description: "Praktikum Pemrograman Mobile - Pertemuan 5: REST API & CRUD Jaringan"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # HTTP client untuk REST API (Pertemuan 5)
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
